@@ -1,4 +1,0 @@
-Línea 1: Git guarda el historial del proyecto.
-Línea 2: Git permite comparar los cambios antes de guardarlos.
-Línea 3: Las ramas permiten trabajar sin dañar main.
-Línea 4: Los mensajes claros describen el cambio realizado.
