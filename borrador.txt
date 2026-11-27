@@ -1,0 +1,3 @@
+Borrador completo
+
+Este archivo se conservó después de deshacer el commit local con `git reset --soft`.
